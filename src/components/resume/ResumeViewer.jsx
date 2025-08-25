@@ -1,0 +1,11 @@
+import React from "react";
+
+const ResumeViewer = () => {
+  return (
+    <div className="w-[300px] md:w-[600px] lg:w-[800px] mx-auto">
+      <div className="  bg-white "><img src="amanresume.svg" alt="" /></div>
+    </div>
+  );
+};
+
+export default ResumeViewer;
