@@ -1,5 +1,6 @@
 import React from "react";
 import portfoli from "../assets/amanportfolio.png";
+import thumblify from "../assets/thumblify.jpg";
 
 const projects = [
   {
@@ -10,34 +11,26 @@ const projects = [
     image: portfoli,
     liveurl: "https://your-live-demo.com",
     githublink: "https://github.com/your-repo",
-    technologies: ["React.js", "Vite", "Tailwind CSS", "React Router","etc"],
+    technologies: ["React.js", "Vite", "Tailwind CSS", "React Router", "etc"],
   },
   {
     id: 2,
-    title: "E-Commerce App",
+    title: "Ai Thumbnail Generator",
     description:
-      "Developed a full-stack e-commerce product management system with React frontend and Node.js/Express backend.",
-    image: portfoli,
-    liveurl: "https://your-ecommerce-demo.com",
-    githublink: "https://github.com/your-repo",
-    technologies: ["React", "Node.js", "Express", "PostgreSQL","etc"],
-  },
-  {
-    id: 3,
-    title: "E-Commerce App",
-    description:
-      "Developed a full-stack e-commerce product management system with React frontend and Node.js/Express backend.",
-    image: portfoli,
-    liveurl: "https://your-ecommerce-demo.com",
-    githublink: "https://github.com/your-repo",
-    technologies: ["React", "Node.js", "Express", "PostgreSQL","etc"],
+      "An AI-powered web application that generates high-quality, customized thumbnails from text prompts in seconds. Built with a responsive interface to help content creators design engaging visuals quickly and effortlessly.",
+    image: thumblify,
+    liveurl: "https://thumblify-1-3lbq.onrender.com/",
+    githublink: "https://github.com/aman-khan0/thumblify",
+    technologies: ["React", "Node.js", "Express", "Mongo Db", "etc"],
   },
 ];
 
 const Projects = () => {
   return (
     <div className="w-full py-10 bg-[#0f0f1a] text-white">
-      <h2 className="text-3xl font-bold text-center mb-10 lg:text-4xl">My Projects</h2>
+      <h2 className="text-3xl font-bold text-center mb-10 lg:text-4xl">
+        My Projects
+      </h2>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 px-6 md:px-12 lg:mb-16 ">
         {projects.map((project) => (
